@@ -11,8 +11,8 @@ class ProductController extends Controller
     {
         $data_toko = [
             'nama_toko' => 'Syadza Maulila Najwa',
-            'alamat_toko' => 'Jl. Terus Jadian Kagak',
-            'status_toko' => 'Belum Pasti'
+            'alamat_toko' => 'Sukapura',
+            'status_toko' => 'Buka'
         ];
 
         $data_product = Product::orderBy('id_product', 'desc')->paginate(10);
